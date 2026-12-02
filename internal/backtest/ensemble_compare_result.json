@@ -1,0 +1,23 @@
+[
+  {
+    "strategy": "集成(voting)",
+    "win_rate": 48.35,
+    "wins": 906,
+    "losses": 968,
+    "total_trades": 1874
+  },
+  {
+    "strategy": "集成(probability)",
+    "win_rate": 47.88,
+    "wins": 1004,
+    "losses": 1093,
+    "total_trades": 2097
+  },
+  {
+    "strategy": "单XGBoost",
+    "win_rate": 47.58,
+    "wins": 1140,
+    "losses": 1256,
+    "total_trades": 2396
+  }
+]
